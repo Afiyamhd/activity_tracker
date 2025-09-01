@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978576165145",
+    "project_id": "activity-157c3",
+    "storage_bucket": "activity-157c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978576165145:android:6d72221d7261c3704b5d88",
+        "android_client_info": {
+          "package_name": "com.example.activity_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdbb4ArrfP_cUM6PziNFBhdi3ECVfP2uQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
